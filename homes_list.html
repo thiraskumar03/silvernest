@@ -1,0 +1,150 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Explore SILVERNEST</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <style>
+    body {
+        
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+      padding-top: 80px;
+    }
+
+    .feature-section {
+      padding: 3rem 1rem;
+    }
+
+    .feature-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature-icon {
+      font-size: 2.5rem;
+      color: #2f6fdb;
+      margin-bottom: 1rem;
+    }
+
+    .feature-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .feature-desc {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      color: #2c3e50;
+    }
+    .body{
+     padding-top: 80px; /* prevents content from hiding behind navbar */
+    }
+
+
+    footer {
+      background-color: #2c3e50;
+      color: #ccc;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="{% url 'welcome' %}">SILVERNEST</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarExplore">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarExplore">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'welcome' %}">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'register' %}">Register</a>
+
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'login_donor' %}">Login</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <div class="container feature-section">
+    <h2 class="section-title">What SILVERNEST Offers</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="feature-card">
+          <div class="feature-icon">💖</div>
+          <div class="feature-title">Support for Elderly Homes</div>
+          <div class="feature-desc">Connect with verified old-age homes and contribute to their daily needs with trust and transparency.</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="feature-card">
+          <div class="feature-icon">🎁</div>
+          <div class="feature-title">Flexible Donation Options</div>
+          <div class="feature-desc">Donate cash, food, clothes, medicine, or mobility aids—choose what matters most to you.</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="feature-card">
+          <div class="feature-icon">📜</div>
+          <div class="feature-title">Receipts & History</div>
+          <div class="feature-desc">Track your donations, download receipts, and see the impact you've made over time.</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="feature-card">
+          <div class="feature-icon">📦</div>
+          <div class="feature-title">Inventory Management</div>
+          <div class="feature-desc">Old-age homes can post urgent needs and manage their inventory with ease.</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <div class="feature-title">Secure & Verified</div>
+          <div class="feature-desc">All homes and donors are verified to ensure safe and meaningful giving.</div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="feature-card">
+          <div class="feature-icon">🌍</div>
+          <div class="feature-title">Community Impact</div>
+          <div class="feature-desc">Join a growing network of compassionate donors making a real difference in elder care.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © {{ now|date:"Y" }} SILVERNEST • Empowering kindness, one donation at a time
+  </footer>
+</body>
+</html>
